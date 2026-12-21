@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+<form>
+        <h1>სასტუმროს ოთახის დაჯავშნა</h1>
+    <p><label for="text">სახელი და გვარი</label>
+        <input type="text" name="name" id="text">
+    </P>
+    <p>
+        <label for="tel">ტელეფონი</label>
+        <input type="tel" name="tel" id="tel">
+    </p>
+    <p>
+        <label for="date">ჩამოსვლის თარიღი</label>
+        <input type="date" name="date" id="date">
+    </p>
+    <p>
+        <label for="number">სტუმრების რაოდენობა</label>
+        <input type="number" name="number" id="number">
+    </p>
+    <p>
+        <label for="city">ქალაქი</label>
+        <select name="city" id="city">
+            <option value="tbilisi">თბილისი</option>
+            <option value="batumi">ბათუმი</option>
+            <option value="zugdidi">ზუგდიდი</option>
+        </select>
+    </p>
+    <p>
+        <label for="room">ოთახის ტიპი</label>
+        <input type="radio" name="room_type" id="room" value="male">ერთადგილიანი
+        <input type="radio" name="room_type" id="room" value="female">ორადგილიანი
+        <input type="radio" name="room_type" id="room" value="family">ოჯახური
+    </p>
+    <P>
+        <label for="add">დამატებითი სერვისები</label>
+        <input type="checkbox" name="add" id="add">საუზმე
+        <input type="checkbox" name="add" id="add">ტრანსფერი
+        <input type="checkbox" name="add" id="add">პარკინგი
+    </P>
+    <p>
+        <label for="comment">კომენტარი</label>
+        <textarea id="comment"></textarea>
+    </p>
+    <p>
+        <button>დაჯავშნა</button>
+    </p>
+</form>
+
+</body>
+
+</html>
